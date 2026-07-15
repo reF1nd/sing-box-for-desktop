@@ -5,7 +5,7 @@ import * as path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const repositoryRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const applicationIconSource = path.resolve(repositoryRoot, "..", "sing-box", "docs", "assets", "icon.svg");
+const applicationIconSource = path.resolve(repositoryRoot, "..", "sing-box-docs", "assets", "icon.svg");
 const statusBarIconSource = path.resolve(
   repositoryRoot,
   "..",
@@ -17,7 +17,7 @@ const statusBarIconSource = path.resolve(
 );
 const linuxSizes = [512, 1024];
 for (const [source, project] of [
-  [applicationIconSource, "https://github.com/SagerNet/sing-box"],
+  [applicationIconSource, "https://github.com/reF1nd/sing-box-docs"],
   [statusBarIconSource, "https://github.com/SagerNet/sing-box-for-apple"],
 ]) {
   if (!fs.existsSync(source)) {

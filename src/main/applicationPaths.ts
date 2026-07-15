@@ -5,7 +5,7 @@ import { join } from "node:path";
 import { secureApplicationUserData } from "./userDataSecurity";
 
 export function configureApplicationPaths(developmentUserDataPath: string) {
-  const userDataPath = developmentUserDataPath || join(app.getPath("appData"), "sing-box");
+  const userDataPath = developmentUserDataPath || join(app.getPath("appData"), "sing-box-reF1nd");
   const sessionDataPath = join(userDataPath, "session");
   const crashDumpsPath = join(userDataPath, "crash_dumps");
   secureApplicationUserData(userDataPath);
