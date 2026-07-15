@@ -96,7 +96,7 @@ const linuxArchitectures = [
 ] as const;
 
 const linuxTargets = new Set(["deb", "rpm", "pacman"]);
-const linuxPackageName = process.env.SFL_PACKAGE_NAME ?? "sfl";
+const linuxPackageName = "sing-box-for-desktop-ref1nd";
 
 function packageLinux() {
   const requestedArchitectures = new Set<string>();
